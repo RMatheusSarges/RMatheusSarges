@@ -1,6 +1,6 @@
 **`Desenvolvedor FullStack`**
 
-Me chamo Matheus Sarges, tenho 20 anos e atualmente curso Ciências da Computação, estou em constante evolução no desenvolvimento de soluções digitais. Tenho grande interesse em unir tecnologia e criatividade para construir aplicações funcionais e experiências marcantes para os usuários.
+Me chamo Reginaldo Matheus Sarges, tenho 21 anos e atualmente curso Ciências da Computação, estou em constante evolução no desenvolvimento de soluções digitais. Tenho grande interesse em unir tecnologia e criatividade para construir aplicações funcionais e experiências marcantes para os usuários.
 
 ### 🤖 Linguagens e Tecnologias
 <p align="left">
