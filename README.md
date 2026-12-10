@@ -18,17 +18,16 @@
 
 ---
 
-### 🧑‍💻 Sobre mim
+### Sobre mim
 
-- 🎓 21 anos, cursando **Ciências da Computação**
-- 📍 Pará, Brasil
-- 💡 Gosto de unir tecnologia e criatividade para criar aplicações funcionais e experiências marcantes
-- 🌱 Atualmente estudando: Node.js, TypeScript
-- 📫 Aberto a estágios, freelas e colaborações
+- 21 anos, cursando **Ciências da Computação**
+- Gosto de unir tecnologia e criatividade para criar aplicações funcionais e experiências marcantes
+- Atualmente estudando: Node.js, TypeScript
+- Aberto a estágios, freelas e colaborações
 
 ---
 
-### 🛠️ Linguagens e Tecnologias
+### Linguagens e Tecnologias
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,java,python,mysql,mongodb,git,github&theme=dark" alt="Tecnologias" />
@@ -36,7 +35,7 @@
 
 ---
 
-### 🚀 Projetos em destaque
+### Projetos em destaque
 
 | Projeto | Descrição | Stack |
 |---|---|---|
