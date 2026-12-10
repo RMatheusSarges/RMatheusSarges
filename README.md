@@ -43,16 +43,3 @@
 | [offQuiz](https://github.com/RMatheusSarges/offQuiz) | Quiz interativo | JavaScript |
 | [studio-ergase-app](https://github.com/RMatheusSarges/studio-ergase-app) | App mobile para cadastro de compras | React Native |
 | [Portfolio](https://github.com/RMatheusSarges/Portfolio) | Meu portfólio pessoal | HTML, CSS |
-
----
-
-### 📊 Estatísticas
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=RMatheusSarges&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RMatheusSarges&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Langs" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=RMatheusSarges&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
-</p>
