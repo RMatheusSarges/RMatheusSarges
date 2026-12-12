@@ -1,7 +1,7 @@
 <h1 align="center">Olá, eu sou o Reginaldo Sarges 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Desenvolvedor+FullStack;Estudante+de+Ci%C3%AAncias+da+Computa%C3%A7%C3%A3o;React+%7C+React+Native+%7C+JavaScript" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.comfont=Fira+Code&size=20&pause=1000&color=color=A855F7&center=true&vCenter=true&width=520&lines=Desenvolvedor+FullStack;Estudante+de+Ci%C3%AAncias+da+Computa%C3%A7%C3%A3o;React+%7C+React+Native+%7C+JavaScript" alt="Typing SVG" />
 </p>
 
 <p align="center">
